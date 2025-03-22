@@ -1,1 +1,1 @@
-详情[点我咨询](https://work.weixin.qq.com/ca/cawcdedf4967b24ce8) ，由[星月互联](www.xingyue.ltd)提供产品和服务支持
+详情[点我咨询](https://work.weixin.qq.com/ca/cawcdedf4967b24ce8) ，由[星月互联](www.xingyue.ltd)提供成品卡和免费邮寄服务
