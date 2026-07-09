@@ -1,1 +1,1 @@
-申请、充值、补卡、转eSIM等[点我咨询](https://work.weixin.qq.com/ca/cawcdedf4967b24ce8) 
+充值、补卡、转eSIM等[点我咨询](https://work.weixin.qq.com/ca/cawcdedf4967b24ce8) 
