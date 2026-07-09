@@ -1,12 +1,6 @@
 # 英国实体 SIM 卡 giffgaff 介绍
 ![英国实体SIM 卡giffgaff 申请、激活和使用教程](https://360card.site/wp-content/uploads/2024/12/Giffgaff-Unlimited-Data-Plan-300x163.webp "英国实体SIM 卡giffgaff 申请、激活和使用教程")
 
-咨询和交流 TG 群：[eSIM Card 交流群](https://t.me/esim_card_fans)
-
-付邮费送 Giffgaff，充 10 英镑 送 5 英镑：[点击提交邮寄信息，由企业提供邮寄服务](https://work.weixin.qq.com/ca/cawcdedf4967b24ce8)
-
-各种储值 Giffgaff 成品卡，免去充值烦恼：[点击咨询细节，由企业提供商品和邮寄服务](https://work.weixin.qq.com/ca/cawcdedf4967b24ce8)
-
 ## giffgaff 是什么
 
 > **Giffgaff**是一家总部位于英国的移动电话公司。作为一家移动虚拟网络电信运营商，Giffgaff使用O2 “O2 (英国)”)的网络，是O2的全资子公司，成立于2009年11月25日。
